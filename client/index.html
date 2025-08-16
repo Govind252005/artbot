@@ -4,11 +4,82 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ART BOT</title>
+    
+    <!-- SEO Meta Tags -->
+    <title>ARTBOT - AI Image Generator | Transform Text to Stunning Images</title>
+    <meta name="description" content="Generate stunning AI images from text in seconds. Free online text-to-image generator powered by advanced AI technology. Create unique visuals from your imagination." />
+    <meta name="keywords" content="AI image generator, text to image, artificial intelligence, image creation, AI art, text-to-image generator" />
+    <meta name="author" content="Rhythem2005" />
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="ARTBOT - AI Image Generator" />
+    <meta property="og:description" content="Transform your words into stunning visuals with our AI-powered text-to-image generator." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://artbot-client.vercel.app" />
+    <meta property="og:image" content="/og-image.png" />
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ARTBOT - AI Image Generator" />
+    <meta name="twitter:description" content="Transform your words into stunning visuals with our AI-powered text-to-image generator." />
+    <meta name="twitter:image" content="/twitter-image.png" />
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="ARTBOT" />
+    
+    <!-- PWA Links -->
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    
+    <!-- Preconnect to External Domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/src/index.css" as="style" />
+    
+    <!-- Styles -->
     <link href="/src/index.css" rel="stylesheet">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "ARTBOT",
+      "description": "AI-powered text-to-image generator",
+      "url": "https://artbot-client.vercel.app",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    
+    <!-- Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('SW registered: ', registration);
+            })
+            .catch((registrationError) => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
   </body>
 </html>

@@ -52,7 +52,7 @@ const Login = () => {
     }, [])
 
     return (
-        <div className='fixed top-0 left-0 right-0 bottom-0 z-50 backdrop-blur-xl bg-gradient-to-br from-gray-900/98 via-slate-900/98 to-black/98 flex justify-center items-center p-4'>
+        <div className='fixed top-0 left-0 right-0 bottom-0 z-50 backdrop-blur-xl bg-gradient-to-br from-gray-900/98 via-slate-900/98 to-black/98 flex justify-center items-center p-3 sm:p-4'>
             
             {/* Animated Background Elements */}
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -62,7 +62,7 @@ const Login = () => {
             </div>
 
             {/* Glassmorphism Container */}
-            <div className='relative w-full max-w-md transform transition-all duration-700 ease-out'>
+            <div className='relative w-full max-w-sm sm:max-w-md transform transition-all duration-700 ease-out'>
                 <div className='absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-3xl blur opacity-75 animate-pulse'></div>
                 
                 <form onSubmit={onSubmitHandler} className='relative bg-gray-900/90 backdrop-blur-2xl rounded-3xl shadow-2xl border border-gray-700/50 overflow-hidden'>
@@ -75,14 +75,14 @@ const Login = () => {
                     </div>
 
                     {/* Premium Header */}
-                    <div className='relative px-8 py-8 bg-gray-800/50 text-white border-b border-gray-700/50'>
+                    <div className='relative px-6 sm:px-8 py-6 sm:py-8 bg-gray-800/50 text-white border-b border-gray-700/50'>
                         <div className='text-center space-y-4'>
                             <div className='inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl shadow-lg'>
                                 <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
                                 </svg>
                             </div>
-                            <h1 className='text-3xl font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent'>
+                            <h1 className='text-2xl sm:text-3xl font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent'>
                                 {state}
                             </h1>
                             <p className='text-gray-300 text-sm leading-relaxed'>
@@ -92,7 +92,7 @@ const Login = () => {
                     </div>
 
                     {/* Premium Form Section */}
-                    <div className='px-8 py-6 space-y-6 bg-gray-900/50'>
+                    <div className='px-6 sm:px-8 py-5 sm:py-6 space-y-5 sm:space-y-6 bg-gray-900/50'>
                         
                         {/* Name Field - Only for Sign Up */}
                         {state !== 'Login' && (

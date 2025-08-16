@@ -1,9 +1,10 @@
-import express from 'express'
-import { generateImage } from '../controllers/imageController.js'
-import userAuth from '../middlewares/auth.js'
+import express from 'express';
+import { generateImage } from '../controllers/imageController.js';
+import userAuth from '../middlewares/auth.js';
 
-const imageRouter = express.Router()
+const imageRouter = express.Router();
 
-imageRouter.post('/generate-image', userAuth, generateImage)
+// Basic route without additional middleware for now
+imageRouter.post('/generate-image', userAuth, generateImage);
 
 export default imageRouter;

@@ -1,9 +1,11 @@
 import React from 'react'
+import { motion } from 'framer-motion'
 import { assets } from '../assets/assets'
+import { useTheme } from '../context/ThemeContext'
 
 const Description = () => {
     return (
-        <div className='flex flex-col items-center justify-center my-24 p-6 md:px-28'>
+        <div className='py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8'>
             <h1 className='text-3xl sm:text-4xl font-semibold'>Create AI Images</h1>
             <p className='text-gray-500 mb-8'>Turn your imagination into visuals</p>
 
